@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Shanvikesarwani/LeetCode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [1096-brace-expansion-ii](https://github.com/Shanvikesarwani/LeetCode/tree/master/1096-brace-expansion-ii) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Shanvikesarwani/LeetCode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1408-string-matching-in-an-array](https://github.com/Shanvikesarwani/LeetCode/tree/master/1408-string-matching-in-an-array) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Shanvikesarwani/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 ## Math
 |  |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/Shanvikesarwani/LeetCode/tree/master/0867-transpose-matrix) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Shanvikesarwani/LeetCode/tree/master/0918-maximum-sum-circular-subarray) |
 | [0976-largest-perimeter-triangle](https://github.com/Shanvikesarwani/LeetCode/tree/master/0976-largest-perimeter-triangle) |
+| [1408-string-matching-in-an-array](https://github.com/Shanvikesarwani/LeetCode/tree/master/1408-string-matching-in-an-array) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Shanvikesarwani/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Shanvikesarwani/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 ## Greedy
@@ -202,4 +204,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Shanvikesarwani/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/Shanvikesarwani/LeetCode/tree/master/0867-transpose-matrix) |
+## String Matching
+|  |
+| ------- |
+| [1408-string-matching-in-an-array](https://github.com/Shanvikesarwani/LeetCode/tree/master/1408-string-matching-in-an-array) |
 <!---LeetCode Topics End-->
